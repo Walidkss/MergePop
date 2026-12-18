@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>MergePop — Merge the Fruits!</title>
+<meta name="description" content="MergePop: swipe to merge matching fruits and reach the watermelon. Works offline.">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#1d1033">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link href="style/main.css" rel="stylesheet" type="text/css">
+</head>
+<body>
+<div class="container">
+  <div class="heading">
+    <div><h1 class="title">MergePop</h1><p class="tagline">Merge the fruits. Reach the 🍉!</p></div>
+    <div class="scores-container"><div class="score-container">0</div><div class="best-container">0</div></div>
+  </div>
+  <div class="above-game">
+    <p class="game-intro">Swipe to merge matching fruits.</p>
+    <a class="restart-button">New Game</a>
+  </div>
+  <div class="game-container">
+    <div class="game-message"><p></p><div class="lower"><a class="keep-playing-button">Keep going</a><a class="retry-button">Try again</a></div></div>
+    <div class="grid-container">
+      <div class="grid-row"><div class="grid-cell"></div><div class="grid-cell"></div><div class="grid-cell"></div><div class="grid-cell"></div></div>
+      <div class="grid-row"><div class="grid-cell"></div><div class="grid-cell"></div><div class="grid-cell"></div><div class="grid-cell"></div></div>
+      <div class="grid-row"><div class="grid-cell"></div><div class="grid-cell"></div><div class="grid-cell"></div><div class="grid-cell"></div></div>
+      <div class="grid-row"><div class="grid-cell"></div><div class="grid-cell"></div><div class="grid-cell"></div><div class="grid-cell"></div></div>
+    </div>
+    <div class="tile-container"></div>
+  </div>
+  <div class="chain" aria-hidden="true"><span>🍒</span><span>›</span><span>🍓</span><span>›</span><span>🍇</span><span>›</span><span>🍋</span><span>›</span><span>🍊</span><span>›</span><span>🍎</span><span>›</span><span>🍐</span><span>›</span><span>🍑</span><span>›</span><span>🍍</span><span>›</span><span>🍈</span><span>›</span><span>🍉</span></div>
+  <p class="game-explanation"><strong class="important">How to play:</strong> Swipe (or use arrow keys) to move all fruits. When two of the same fruit touch, they <strong>merge into the next fruit!</strong> Reach the watermelon 🍉 to win — then keep going for the crown 👑.</p>
+  <p class="credit">MergePop is a reskin by Walid, built on the open-source 2048 engine by Gabriele Cirulli (MIT licence — see LICENSE.txt). Works offline after first load.</p>
+</div>
+<script src="js/bind_polyfill.js"></script>
+<script src="js/classlist_polyfill.js"></script>
+<script src="js/animframe_polyfill.js"></script>
+<script src="js/keyboard_input_manager.js"></script>
+<script src="js/html_actuator.js"></script>
+<script src="js/grid.js"></script>
+<script src="js/tile.js"></script>
+<script src="js/local_storage_manager.js"></script>
+<script src="js/game_manager.js"></script>
+<script src="js/application.js"></script>
+<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js');});}</script>
+</body>
+</html>

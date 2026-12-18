@@ -1,0 +1,25 @@
+{
+  "name": "MergePop \u2014 Merge the Fruits",
+  "short_name": "MergePop",
+  "description": "Swipe to merge matching fruits and reach the watermelon. Works offline.",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#1d1033",
+  "theme_color": "#1d1033",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
